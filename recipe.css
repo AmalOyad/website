@@ -1,0 +1,39 @@
+body {
+    background-color: rgb(240, 195, 240);
+}
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Copperplate', fantasy;
+}
+
+h3{
+    font-family: 'Papyrus', fantasy;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+.description {
+    text-align: center;
+}
+
+li {
+    font-family: 'Courier New', monospace;
+}
+
+p {
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+a {
+    font-family: 'Lucida Handwriting', cursive;
+}
